@@ -22,6 +22,28 @@ The user interface is in Polish; code, comments and logs are in English.
   automatically or finished from the service panel; a health monitor takes the kiosk out of service when a device fails
   and brings it back when it recovers.
 
+## Screenshots
+
+All data in the screenshots is made up.
+
+### Start screen
+
+The customer chooses a receipt or an invoice, or simply scans the first product.
+
+![Start screen](Screenshots/start.png)
+
+### Products and basket
+
+Browsing a category with live stock; the basket stays on the right.
+
+![Products and basket](Screenshots/cart.png)
+
+### Payment
+
+Waiting for a card at the payment terminal.
+
+![Payment](Screenshots/payment.png)
+
 ## Technology
 
 * **.NET 10**, **ASP.NET Core Blazor Server** – kiosk UI, service panel and workstation settings, hosted as a Windows service
